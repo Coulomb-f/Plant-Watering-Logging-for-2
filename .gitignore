@@ -1,0 +1,12 @@
+# Database file - everyone should start with their own
+plants.db
+
+# Generated images
+*.png
+
+# VS Code and Dev Container state
+.vscode/
+.devcontainer/
+
+# Python virtual environment (if you created one)
+.venv/
